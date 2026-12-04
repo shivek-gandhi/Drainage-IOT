@@ -1,0 +1,350 @@
+{
+  "version": 1,
+  "author": "DrainSmart",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-esp32-devkit-v1",
+      "id": "esp",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-hc-sr04",
+      "id": "sonar",
+      "top": -100,
+      "left": 220,
+      "attrs": {
+        "distance": "90"
+      }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "rain",
+      "top": -100,
+      "left": -160,
+      "attrs": {
+        "value": "1024"
+      }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "flow",
+      "top": 20,
+      "left": -160,
+      "attrs": {
+        "value": "410"
+      }
+    },
+    {
+      "type": "wokwi-slide-switch",
+      "id": "outlet",
+      "top": 140,
+      "left": -160,
+      "attrs": {}
+    },
+    {
+      "type": "board-ssd1306",
+      "id": "oled",
+      "top": 45,
+      "left": 215,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-led",
+      "id": "green",
+      "top": 165,
+      "left": 220,
+      "attrs": {
+        "color": "green"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "red",
+      "top": 165,
+      "left": 300,
+      "attrs": {
+        "color": "red"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "pump",
+      "top": 165,
+      "left": 400,
+      "attrs": {
+        "color": "blue"
+      }
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "buzz",
+      "top": 230,
+      "left": -130,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-relay-module",
+      "id": "relay",
+      "top": 35,
+      "left": 380,
+      "attrs": {
+        "transistor": "npn"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rg",
+      "top": 215,
+      "left": 220,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rr",
+      "top": 215,
+      "left": 300,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rp",
+      "top": 215,
+      "left": 400,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": -10,
+      "left": 210,
+      "attrs": {
+        "value": "1000"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r2",
+      "top": -10,
+      "left": 295,
+      "attrs": {
+        "value": "2000"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "esp:VIN",
+      "sonar:VCC",
+      "red",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "sonar:GND",
+      "black",
+      []
+    ],
+    [
+      "esp:D5",
+      "sonar:TRIG",
+      "green",
+      []
+    ],
+    [
+      "sonar:ECHO",
+      "r1:1",
+      "orange",
+      []
+    ],
+    [
+      "r1:2",
+      "esp:D18",
+      "orange",
+      []
+    ],
+    [
+      "r1:2",
+      "r2:1",
+      "orange",
+      []
+    ],
+    [
+      "r2:2",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "esp:3V3",
+      "rain:VCC",
+      "red",
+      []
+    ],
+    [
+      "esp:3V3",
+      "flow:VCC",
+      "red",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "rain:GND",
+      "black",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "flow:GND",
+      "black",
+      []
+    ],
+    [
+      "rain:SIG",
+      "esp:D34",
+      "green",
+      []
+    ],
+    [
+      "flow:SIG",
+      "esp:D35",
+      "green",
+      []
+    ],
+    [
+      "outlet:2",
+      "esp:D19",
+      "green",
+      []
+    ],
+    [
+      "outlet:1",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "esp:VIN",
+      "oled:VCC",
+      "red",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "oled:GND",
+      "black",
+      []
+    ],
+    [
+      "esp:D21",
+      "oled:SDA",
+      "green",
+      []
+    ],
+    [
+      "esp:D22",
+      "oled:SCL",
+      "blue",
+      []
+    ],
+    [
+      "esp:D25",
+      "rg:1",
+      "green",
+      []
+    ],
+    [
+      "rg:2",
+      "green:A",
+      "green",
+      []
+    ],
+    [
+      "green:C",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "esp:D26",
+      "rr:1",
+      "green",
+      []
+    ],
+    [
+      "rr:2",
+      "red:A",
+      "green",
+      []
+    ],
+    [
+      "red:C",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "esp:D27",
+      "buzz:2",
+      "green",
+      []
+    ],
+    [
+      "buzz:1",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "esp:VIN",
+      "relay:VCC",
+      "red",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "relay:GND",
+      "black",
+      []
+    ],
+    [
+      "esp:D23",
+      "relay:IN",
+      "green",
+      []
+    ],
+    [
+      "esp:3V3",
+      "relay:COM",
+      "red",
+      []
+    ],
+    [
+      "relay:NO",
+      "rp:1",
+      "green",
+      []
+    ],
+    [
+      "rp:2",
+      "pump:A",
+      "green",
+      []
+    ],
+    [
+      "pump:C",
+      "esp:GND.1",
+      "black",
+      []
+    ]
+  ],
+  "dependencies": {}
+}

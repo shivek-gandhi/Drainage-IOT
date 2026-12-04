@@ -1,0 +1,4 @@
+PubSubClient
+ArduinoJson@7.4.2
+Adafruit GFX Library
+Adafruit SSD1306

@@ -1,0 +1,8 @@
+{
+  "observed_source": "https://nwdp.nwic.gov.in/en/dataset/rainfall-bihar-telemetry-hourlydata",
+  "observed_status": "not downloaded: network/DNS unavailable",
+  "bundled_rainfall": "synthetic demo, seed 2026",
+  "depth_labels": "simulated, seed 77",
+  "license": "check portal terms before redistribution",
+  "station": "none; synthetic only"
+}

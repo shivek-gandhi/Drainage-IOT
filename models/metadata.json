@@ -1,0 +1,97 @@
+{
+  "version": "1.0",
+  "model": "Random Forest",
+  "validation_best_including_baselines": "Random Forest",
+  "source": "Open-Meteo historical gridded rainfall estimates; complete wet-day window; synthetic depth labels",
+  "labels": "synthetic water-balance labels; not field validated",
+  "features": [
+    "rain_t",
+    "rain_roll3",
+    "depth_t",
+    "depth_change",
+    "flow_t",
+    "outlet_open",
+    "catchment_m2",
+    "ponding_m2",
+    "runoff_C",
+    "drain_capacity",
+    "crossing_capacity",
+    "pump_on"
+  ],
+  "units": {
+    "depth": "cm",
+    "rain": "mm/h",
+    "flow": "m3/h",
+    "area": "m2"
+  },
+  "ranges": {
+    "rain_t": [
+      0.0,
+      8.671212386187634
+    ],
+    "rain_roll3": [
+      0.0,
+      18.52037593972941
+    ],
+    "depth_t": [
+      0.0,
+      17.93030995041978
+    ],
+    "depth_change": [
+      -2.309979731797401,
+      3.1743460412395805
+    ],
+    "flow_t": [
+      0.0,
+      12.449697641086603
+    ],
+    "outlet_open": [
+      0.0,
+      1.0
+    ],
+    "catchment_m2": [
+      503.68234200636766,
+      1996.121092922951
+    ],
+    "ponding_m2": [
+      200.53619785519015,
+      997.3002645385054
+    ],
+    "runoff_C": [
+      0.302594139097207,
+      0.8991220501767994
+    ],
+    "drain_capacity": [
+      10.027247561233887,
+      79.86861638191898
+    ],
+    "crossing_capacity": [
+      5.001675886770183,
+      79.90502082430703
+    ],
+    "pump_on": [
+      0.0,
+      0.0
+    ]
+  },
+  "split": {
+    "train": {
+      "rows": 14280,
+      "storms": 34
+    },
+    "validation": {
+      "rows": 2940,
+      "storms": 7
+    },
+    "test": {
+      "rows": 3360,
+      "storms": 8
+    }
+  },
+  "rf_parameters": {
+    "max_depth": 18,
+    "min_samples_leaf": 2,
+    "n_estimators": 80
+  },
+  "threshold_cm": 15
+}

@@ -1,0 +1,27 @@
+{
+  "source": "https://open-meteo.com/en/docs/historical-weather-api",
+  "provider": "Open-Meteo",
+  "model": "unconfirmed (not recorded in CSV)",
+  "source_type": "historical gridded estimates, not gauge observations",
+  "file": "khagaria_rainfall_2025.csv",
+  "sha256": "c88b40708a3ecd97920850f253bd0a549f2930dbd646c11b84a9888e167d313c",
+  "grid": {
+    "latitude": 25.5,
+    "longitude": 86.5,
+    "elevation": 40.0,
+    "utc_offset_seconds": 0,
+    "timezone": "GMT",
+    "timezone_abbreviation": "GMT"
+  },
+  "timezone": "UTC",
+  "units": "mm per preceding hour",
+  "terms": "CC BY 4.0; weather data by Open-Meteo.com; retain underlying model attribution once confirmed",
+  "coverage": [
+    "2025-01-01 00:00:00+00:00",
+    "2025-12-31 23:00:00+00:00"
+  ],
+  "missing_hours": 0,
+  "events": 49,
+  "rows": 8760,
+  "import_date_utc": "2026-12-03T06:22:51.512551+00:00"
+}

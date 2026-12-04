@@ -1,0 +1,6 @@
+{"device_id": "example-node", "session_id": "example-only", "seq": 0, "virtual_hour": 0, "sample_mode": "accelerated", "depth_cm": 4, "rain_mm_h": 15, "flow_m3_h": 10, "outlet_open": true, "pump_on": false, "sensor_ok": true}
+{"device_id": "example-node", "session_id": "example-only", "seq": 1, "virtual_hour": 1, "sample_mode": "accelerated", "depth_cm": 8, "rain_mm_h": 30, "flow_m3_h": 10, "outlet_open": true, "pump_on": false, "sensor_ok": true}
+{"device_id": "example-node", "session_id": "example-only", "seq": 2, "virtual_hour": 2, "sample_mode": "accelerated", "depth_cm": 14, "rain_mm_h": 50, "flow_m3_h": 10, "outlet_open": true, "pump_on": false, "sensor_ok": true}
+{"device_id": "example-node", "session_id": "example-only", "seq": 3, "virtual_hour": 3, "sample_mode": "accelerated", "depth_cm": 24, "rain_mm_h": 65, "flow_m3_h": 0, "outlet_open": false, "pump_on": false, "sensor_ok": true}
+{"device_id": "example-node", "session_id": "example-only", "seq": 4, "virtual_hour": 4, "sample_mode": "accelerated", "depth_cm": 31, "rain_mm_h": 20, "flow_m3_h": 0, "outlet_open": false, "pump_on": false, "sensor_ok": true}
+{"device_id": "example-node", "session_id": "example-only", "seq": 5, "virtual_hour": 5, "sample_mode": "accelerated", "depth_cm": 31, "rain_mm_h": 0, "flow_m3_h": 0, "outlet_open": false, "pump_on": false, "sensor_ok": true}
