@@ -3,7 +3,7 @@ pandas==2.2.3
 scikit-learn==1.7.2
 joblib==1.5.3
 pydantic==2.13.5
-plotly==6.5.2
+plotly>=5.18.0,<7.0.0
 reportlab==4.4.9
 streamlit==1.52.2
 paho-mqtt==2.1.0
